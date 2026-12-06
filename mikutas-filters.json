@@ -1,0 +1,258 @@
+{
+  "collection": "MIKUTAS Editorial Filter Suite",
+  "version": "1.0.0",
+  "inspiredBy": "@mikutas (Jacqueline Mikuta) — Berlin & Mallorca editorial photography aesthetic",
+  "note": "Reconstructed from documented Lightroom color-grading recipes and preset analyses of the @mikutas style (direct Instagram profile returned HTTP 429). Values use standard Adobe Lightroom scales unless noted.",
+  "presets": [
+    {
+      "id": "berlin-slate",
+      "code": "M01",
+      "name": "Berlin Slate",
+      "subtitle": "Signature Desaturated Editorial",
+      "description": "The signature @mikutas look: heavily desaturated environment via negative vibrance, lifted matte shadows with a subtle steel-blue curve tint, gritty street clarity, muted olive-charcoal foliage, and bronzed warm skin tones.",
+      "bestFor": ["Street fashion", "Urban concrete & stone", "Portraits", "Consistent grey-blue feeds"],
+      "light": {
+        "exposure": 0.05,
+        "contrast": 18,
+        "highlights": -24,
+        "shadows": 18,
+        "whites": 8,
+        "blacks": -10
+      },
+      "toneCurve": {
+        "fade": 18,
+        "curveContrast": 14,
+        "blueShadowLift": 14,
+        "masterPoints": [[0, 18], [64, 58], [128, 128], [192, 198], [255, 248]],
+        "bluePoints": [[0, 14], [72, 70], [160, 160], [255, 253]]
+      },
+      "color": {
+        "temperature": -6,
+        "tint": 2,
+        "vibrance": -42,
+        "saturation": -16,
+        "clarity": 24
+      },
+      "hsl": {
+        "red":     { "h": 4,   "s": -10, "l": -10 },
+        "orange":  { "h": -4,  "s": 6,   "l": -18 },
+        "yellow":  { "h": -12, "s": -58, "l": -8  },
+        "green":   { "h": -22, "s": -74, "l": -18 },
+        "aqua":    { "h": -10, "s": -48, "l": -10 },
+        "blue":    { "h": -8,  "s": -36, "l": -18 },
+        "purple":  { "h": 0,   "s": -60, "l": -10 },
+        "magenta": { "h": 0,   "s": -55, "l": -8  }
+      },
+      "splitToning": {
+        "shadowHue": 214,
+        "shadowSat": 14,
+        "highlightHue": 38,
+        "highlightSat": 5
+      },
+      "effects": {
+        "grain": 12,
+        "vignette": -14
+      }
+    },
+    {
+      "id": "dove-grey",
+      "code": "M02",
+      "name": "Dove Grey",
+      "subtitle": "White-Faded Minimal",
+      "description": "Airier high-key variation with clean lifted whites, velvety matte shadows, ultra-desaturated greens and yellows, and understated bronzed skin.",
+      "bestFor": ["Overcast daylight", "Minimalist outfits", "White rooms & cafes", "Flatlays"],
+      "light": {
+        "exposure": 0.22,
+        "contrast": 8,
+        "highlights": -16,
+        "shadows": 26,
+        "whites": 16,
+        "blacks": -4
+      },
+      "toneCurve": {
+        "fade": 24,
+        "curveContrast": 8,
+        "blueShadowLift": 10,
+        "masterPoints": [[0, 24], [64, 66], [128, 132], [192, 198], [255, 250]],
+        "bluePoints": [[0, 10], [72, 70], [160, 160], [255, 254]]
+      },
+      "color": {
+        "temperature": -8,
+        "tint": 1,
+        "vibrance": -52,
+        "saturation": -22,
+        "clarity": 14
+      },
+      "hsl": {
+        "red":     { "h": 2,   "s": -14, "l": -6  },
+        "orange":  { "h": -2,  "s": 0,   "l": -10 },
+        "yellow":  { "h": -10, "s": -68, "l": 4   },
+        "green":   { "h": -20, "s": -82, "l": -10 },
+        "aqua":    { "h": -8,  "s": -58, "l": 2   },
+        "blue":    { "h": -6,  "s": -48, "l": -8  },
+        "purple":  { "h": 0,   "s": -70, "l": 0   },
+        "magenta": { "h": 0,   "s": -65, "l": 0   }
+      },
+      "splitToning": {
+        "shadowHue": 210,
+        "shadowSat": 10,
+        "highlightHue": 42,
+        "highlightSat": 3
+      },
+      "effects": {
+        "grain": 10,
+        "vignette": -8
+      }
+    },
+    {
+      "id": "deep-urban",
+      "code": "M03",
+      "name": "Deep Blue Urban",
+      "subtitle": "Moody High-Contrast Street",
+      "description": "Edgy high-fashion street grade with deeper blacks, strong micro-contrast, pronounced steel-indigo shadows, and richer sun-tanned skin luminance.",
+      "bestFor": ["Leather & denim", "Moody cityscapes", "Direct afternoon light", "Editorial portraits"],
+      "light": {
+        "exposure": -0.1,
+        "contrast": 28,
+        "highlights": -30,
+        "shadows": 10,
+        "whites": 10,
+        "blacks": -18
+      },
+      "toneCurve": {
+        "fade": 11,
+        "curveContrast": 22,
+        "blueShadowLift": 18,
+        "masterPoints": [[0, 11], [64, 52], [128, 126], [192, 200], [255, 248]],
+        "bluePoints": [[0, 18], [72, 72], [160, 160], [255, 252]]
+      },
+      "color": {
+        "temperature": -12,
+        "tint": 3,
+        "vibrance": -36,
+        "saturation": -14,
+        "clarity": 32
+      },
+      "hsl": {
+        "red":     { "h": 5,   "s": -6,  "l": -14 },
+        "orange":  { "h": -6,  "s": 10,  "l": -24 },
+        "yellow":  { "h": -15, "s": -62, "l": -14 },
+        "green":   { "h": -26, "s": -78, "l": -26 },
+        "aqua":    { "h": -12, "s": -40, "l": -18 },
+        "blue":    { "h": -10, "s": -24, "l": -26 },
+        "purple":  { "h": 0,   "s": -55, "l": -15 },
+        "magenta": { "h": 0,   "s": -50, "l": -12 }
+      },
+      "splitToning": {
+        "shadowHue": 220,
+        "shadowSat": 18,
+        "highlightHue": 36,
+        "highlightSat": 4
+      },
+      "effects": {
+        "grain": 16,
+        "vignette": -22
+      }
+    },
+    {
+      "id": "casa-cozy",
+      "code": "M04",
+      "name": "Casa Cozy",
+      "subtitle": "Charcoal & Warm Linen",
+      "description": "Tailored for natural-light interiors, microcement, raw wood, coffee & cozy textures: gentle warmth in highlights balanced against neutral charcoal shadows.",
+      "bestFor": ["Interiors & architecture", "Coffee & dining", "Linen & neutral palettes", "Window light"],
+      "light": {
+        "exposure": 0.08,
+        "contrast": 14,
+        "highlights": -20,
+        "shadows": 20,
+        "whites": 6,
+        "blacks": -8
+      },
+      "toneCurve": {
+        "fade": 15,
+        "curveContrast": 12,
+        "blueShadowLift": 6,
+        "masterPoints": [[0, 15], [64, 59], [128, 129], [192, 196], [255, 246]],
+        "bluePoints": [[0, 6], [72, 70], [160, 158], [255, 250]]
+      },
+      "color": {
+        "temperature": 8,
+        "tint": 2,
+        "vibrance": -34,
+        "saturation": -18,
+        "clarity": 16
+      },
+      "hsl": {
+        "red":     { "h": 4,   "s": -16, "l": -8  },
+        "orange":  { "h": -4,  "s": -10, "l": -12 },
+        "yellow":  { "h": -14, "s": -48, "l": -6  },
+        "green":   { "h": -24, "s": -68, "l": -18 },
+        "aqua":    { "h": -10, "s": -55, "l": -10 },
+        "blue":    { "h": -6,  "s": -56, "l": -14 },
+        "purple":  { "h": 0,   "s": -65, "l": -8  },
+        "magenta": { "h": 0,   "s": -60, "l": -8  }
+      },
+      "splitToning": {
+        "shadowHue": 215,
+        "shadowSat": 7,
+        "highlightHue": 40,
+        "highlightSat": 10
+      },
+      "effects": {
+        "grain": 10,
+        "vignette": -12
+      }
+    },
+    {
+      "id": "mallorca-calas",
+      "code": "M05",
+      "name": "Mallorca Calas",
+      "subtitle": "Sun-Drenched Bronze Film",
+      "description": "Mediterranean travel & coastal grade: sun-kissed terracotta & bronzed skin, muted deep teal-slate water, creamy rolled-off highlights, and fine 35mm film grain.",
+      "bestFor": ["Beach & coastal travel", "Golden hour", "Mediterranean stone", "Summer editorial"],
+      "light": {
+        "exposure": 0.04,
+        "contrast": 16,
+        "highlights": -32,
+        "shadows": 22,
+        "whites": 4,
+        "blacks": -8
+      },
+      "toneCurve": {
+        "fade": 14,
+        "curveContrast": 14,
+        "blueShadowLift": 10,
+        "masterPoints": [[0, 14], [64, 58], [128, 128], [192, 195], [255, 245]],
+        "bluePoints": [[0, 10], [72, 71], [160, 158], [255, 249]]
+      },
+      "color": {
+        "temperature": 14,
+        "tint": 3,
+        "vibrance": -28,
+        "saturation": -12,
+        "clarity": 18
+      },
+      "hsl": {
+        "red":     { "h": 6,   "s": -6,  "l": -12 },
+        "orange":  { "h": -5,  "s": 12,  "l": -20 },
+        "yellow":  { "h": -16, "s": -40, "l": -10 },
+        "green":   { "h": -28, "s": -64, "l": -22 },
+        "aqua":    { "h": -14, "s": -32, "l": -16 },
+        "blue":    { "h": -12, "s": -26, "l": -20 },
+        "purple":  { "h": 0,   "s": -55, "l": -10 },
+        "magenta": { "h": 0,   "s": -48, "l": -8  }
+      },
+      "splitToning": {
+        "shadowHue": 212,
+        "shadowSat": 11,
+        "highlightHue": 38,
+        "highlightSat": 12
+      },
+      "effects": {
+        "grain": 18,
+        "vignette": -16
+      }
+    }
+  ]
+}
